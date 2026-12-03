@@ -9,6 +9,7 @@
 
 **Background**:
 - The purpose of this data visualization is to demonstrate skills learned in DSC-563 Module 7; The audience and questions are hypothetical.
+- Assigned Student Group: C - Communicating Uncertainty
 - Learning Objective: Visualization discussion and certification reflection.
 - Intended audience: CDC’s High Obesity Program (HOP) leadership team.
 - Question: Are we confident that these counties should receive intervention funding?
@@ -16,19 +17,27 @@
 **Relevant Links**:
 - GitHub Repository: https://github.com/jasirard/DSC563_M07
 - GitHub Profile: https://github.com/jasirard
-- Tableau Evidence URL: [pending]
+- Tableau Evidence URL: https://public.tableau.com/app/profile/jeffrey.sirard/viz/JSirard-M7-Tableau/XYPoint
 - Tableau Profile: https://public.tableau.com/app/profile/jeffrey.sirard/vizzes
 
 **Assessment Guidance**:
 
-   - All project files are located in this repository; Click to open each file.
-   - Evidence (screenshots, before/after charts, etc.) are contained within the Tableau packaged workbook and PowerPoint presentation (see File Directory).
+- All project files are located in this repository; Click to open each file
 
-**File Directory**:
+**File Directory & Evidence**:
 - **JSirard-M7-Tableau.twbx**: Tableau packaged workbook used for CDC dataset analysis and final presentation.
 - **PLACES_Local_Data_for_Better_Health,_County_Data,_2025_release_20261105.zip**: Compressed CDC "PLACES" dataset used for Module 7 analysis and Tableau visualization work; Same dataset used for previous modules.
 - **DSC 563 Module 7 Presentation.pptx**: PowerPoint presentation used for DSC 563 Module 7 VoiceThread.
-- **m7-image.png**: Evidence; [pending]
+- **m7-certification.png**: Salesforce Trailhead badges obtained December 1st, 2026 by author.
+- **m7-crosstab.png**: Crosstab to verify data against two selected counties (Hidalgo, TX & Wayne, MI).
+- **m7-gantt-chart.png**: Modified Gantt chart inspired by course-required reading (Wilke, 2019, Chapter 16).
+- **m7-gantt-chart-and-tooltip.png**: Modified Gantt chart with hover-over tooltip.
+- **m7-gantt-chart-labels.png**: Modified Gantt chart with mark labels.
+- **m7-hidalgo-TX-tooltip.png**: From county map; Used in Crosstab.
+- **m7-rank-comparison-calculation.png**: Calculated field used in Tableau to show consequential analytical comparison.
+- **m7-validation.png**: Result of consequential analytical comparison analysis.
+- **m7-wayne-MI-tooltip.png**: From county map; Used in Crosstab.
+- **m7-worcester-MA-tooltip.png**: From county map; Used to show improvement to base map visualization.
 - **README.md**: This document!
 
 **Dataset Summary** (CDC PLACES 2023):
@@ -51,7 +60,7 @@ _iii. Data Preparation, Calculations, and Filters_:
 - Population Classification: Categorized counties by TotalPopulation into Rural (<50k), Suburban (50k–250k), and Urban (>250k)
 - Derived Measure: Calculated Estimated Obese Adults for population impact scatterplot using: Adult Population × (Obesity Prevalence ÷ 100).
 - Null values treated as missing; Data for Pennsylvania and Kentucky are not available in the CDC PLACES 2023 dataset.
-- Funding Priority Rank: Calculated field [pending] ...
+- Funding Priority Rank: Calculated field used to rank counties by their prevalence and population impact percentile; Used in consequential comparison discussion (see DSC 563 Module 7 Presentation in File Directory above).
   
 _iv. Data Source and Reuse Information_:
    - Data source: Centers for Disease Control and Prevention (CDC). (2026). PLACES: Local Data for Better Health, County Data 2023 release [Dataset]. U.S. Department of Health and Human Services.
