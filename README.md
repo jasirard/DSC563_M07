@@ -15,6 +15,7 @@
 - Question: Are we confident that these counties should receive intervention funding?
 
 **Relevant Links**:
+- Salesforce Profile (Badges): https://www.salesforce.com/trailblazer/li9vnk1vewz7wb4k3c
 - GitHub Repository: https://github.com/jasirard/DSC563_M07
 - GitHub Profile: https://github.com/jasirard
 - Tableau Evidence URL: https://public.tableau.com/app/profile/jeffrey.sirard/viz/JSirard-M7-Tableau/XYPoint
